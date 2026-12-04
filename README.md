@@ -63,6 +63,7 @@ updated: "2026-12-03"
 | Feature_Engineering | [[07-ml/13-data-engineering/Feature_Engineering]] | Preprocessing, feature construction, selection methods, and the four shapes of feature leakage. |
 | MLOps_and_Deployment | [[07-ml/14-mlops/MLOps_and_Deployment]] | Serving patterns, inference engines, drift monitoring and silent-failure detection. |
 | Training_and_Inference_Optimization | [[07-ml/14-mlops/Training_and_Inference_Optimization]] | Parallelism and ZeRO, mixed precision, LoRA/QLoRA, KV cache and quantization trade-offs. |
+| Langfuse_LLM_Observability | [[07-ml/14-mlops/Langfuse_LLM_Observability]] | Open-source LLM tracing, prompt versioning and evals; four-store architecture and the real cost of self-hosting. |
 | Model_Evaluation_and_Experiments | [[07-ml/15-evaluation/Model_Evaluation_and_Experiments]] | Splitting rules, metric selection, ablation, significance testing, and the offline-online gap. |
 | AI_Safety_and_Interpretability | [[07-ml/16-safety/AI_Safety_and_Interpretability]] | Attack surface by stage, prompt injection, data poisoning, privacy and fairness. |
 | Project_Cases | [[07-ml/17-practice/Project_Cases]] | Eight project archetypes in problem-solution-pitfall-acceptance form, plus a launch checklist. |
