@@ -1,7 +1,7 @@
 ---
 title: 技术笔记
 tags: [index, wiki]
-updated: "2026-11-24"
+updated: "2026-12-03"
 ---
 
 # 技术笔记
@@ -34,6 +34,7 @@ updated: "2026-11-24"
 | ReAct_and_Plan_Execute | [[12-ai-agent/01-agent/ReAct_and_Plan_Execute]] | Contrasts interleaved reasoning–acting (ReAct) with upfront planning followed by execution, including selection criteria. |
 | Function_Call_vs_Skill | [[12-ai-agent/01-agent/Function_Call_vs_Skill]] | Separates the function-calling protocol layer from the skill knowledge layer, and explains why they are frequently confused. |
 | Loop_Engineering | [[12-ai-agent/01-agent/Loop_Engineering]] | Engineering the outer control loop of an agent: triggers, verification, state, budgets and stop conditions. |
+| Orchestration_Patterns_Supervisor_Pipeline_Swarm | [[12-ai-agent/01-agent/Orchestration_Patterns_Supervisor_Pipeline_Swarm]] | Why the three topologies differ, the two things "swarm" means, their failure modes, and when multi-agent is over-engineering. |
 | RAG_Pipeline_Basics | [[12-ai-agent/02-rag/RAG_Pipeline_Basics]] | The five-stage RAG pipeline, per-stage pitfalls, evaluation metrics and when RAG is the wrong tool. |
 | TinyRAG_Minimal_Implementation | [[12-ai-agent/02-rag/TinyRAG_Minimal_Implementation]] | A minimal teaching implementation of RAG and the four practical insights it reveals. |
 | LightRAG_Graph_Retrieval | [[12-ai-agent/02-rag/LightRAG_Graph_Retrieval]] | Lightweight graph-augmented retrieval with dual-level search, incremental indexing and comparison to GraphRAG. |
