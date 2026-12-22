@@ -82,6 +82,7 @@ updated: "2026-12-22"
 ### Security
 - [SQL Injection & JWT](08-security/01-sql-injection/00-Index.md)
 - [Security & Compliance](08-security/02-compliance/00-Index.md)
+- [Software Protection & Licensing](08-security/03-software-protection/00-Index.md)
 
 ### Storage
 - [Cold/Hot Data Storage](09-storage/Cold_Hot_Data_Storage.md)
