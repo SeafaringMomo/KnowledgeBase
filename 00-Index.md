@@ -1,7 +1,7 @@
 ---
 title: Obsidian Wiki 总索引
 tags: [index, wiki]
-updated: "2026-11-24"
+updated: "2026-12-22"
 ---
 
 # Obsidian Wiki Index
@@ -38,6 +38,7 @@ updated: "2026-11-24"
 - [05-Virtualization](02-back-end/05-virtualization/00-Index.md)
 - [06-ServerHardware](02-back-end/06-server-hardware/00-Index.md)
 - [07-BigDataFramework](02-back-end/07-big-data-framework/00-Index.md)
+- [08-Python](02-back-end/08-python/00-Index.md)
 
 ### API
 - [API Docs](03-api/00-Index.md)
@@ -100,4 +101,4 @@ updated: "2026-11-24"
 
 ---
 
-*Last updated: 2026-11-24*
+*Last updated: 2026-12-22*

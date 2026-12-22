@@ -1,7 +1,7 @@
 ---
 title: 技术笔记
 tags: [index, wiki]
-updated: "2026-12-03"
+updated: "2026-12-22"
 ---
 
 # 技术笔记
@@ -72,6 +72,7 @@ updated: "2026-12-03"
 | CDC_Incremental_Data_Capture | [[02-back-end/02-database/CDC_Incremental_Data_Capture]] | Log-based change capture versus polling, six failure modes, and where CDC belongs in the pipeline. |
 | Database_Access_Control | [[02-back-end/02-database/Database_Access_Control]] | Table/column/row permission granularity, four ways to implement row-level security, and the bypass holes. |
 | OceanBase_Overview | [[02-back-end/02-database/OceanBase_Overview]] | OceanBase architecture, community versus enterprise edition gaps, and when a distributed database is overkill. |
+| Jinja2_Template_Engine | [[02-back-end/08-python/Jinja2_Template_Engine]] | Pallets' Python template engine: compile-time model, inheritance, autoescape/undefined semantics, failure modes, and its role in RAG prompts and LLM chat templates. |
 
 ## Dataview 表格示例
 
