@@ -1,7 +1,7 @@
 ---
 title: Transformer 架构
 tags: [技术, 深度学习, transformer, 架构]
-updated: "2026-11-10"
+updated: "2026-12-23"
 ---
 
 # Transformer 架构
@@ -40,6 +40,8 @@ Transformer 由 Google 在 2017 年的论文《Attention Is All You Need》提�
 | 层归一化 | 稳定训练 | 原论文 Post-LN，现代多用 Pre-LN 或 RMSNorm |
 
 **为什么残差 + LayerNorm 是关键**：没有它们，6 层以上就很难训；有了它们，才能堆到几十上百层（GPT-3 有 96 层）。
+
+**为什么不用 Batch Normalization（BN）**：BN 在 batch 维度统计均值/方差，依赖 batch 大小；序列长度不一、推理 batch=1 时统计量不稳定。LN 对每个样本独立归一化，训练与推理行为一致，所以 Transformer 用 LN（现代模型多用 RMSNorm）。CNN 仍常用 BN，因为图像在同一 batch 内的空间统计比较稳定。
 
 ## 为什么它能取代 RNN
 
@@ -97,4 +99,4 @@ Transformer 由 Google 在 2017 年的论文《Attention Is All You Need》提�
 - 《动手学深度学习》第 10 章（Transformer 实现）
 - 本仓库：[注意力机制](Attention_Mechanism.md) · [LLM 基础](../04-llm/LLM_Fundamentals.md)
 
-*Last updated: 2026-11-10*
+*Last updated: 2026-12-23*

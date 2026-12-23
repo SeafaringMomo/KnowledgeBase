@@ -1,7 +1,7 @@
 ---
 title: 深度学习基础章节索引
 tags: [index, 深度学习, 神经网络]
-updated: "2026-11-24"
+updated: "2026-12-23"
 ---
 
 # 03-深度学习基础
@@ -14,6 +14,7 @@ updated: "2026-11-24"
 - [编码器—解码器架构](Encoder_Decoder_Architecture.md)
 - [注意力机制](Attention_Mechanism.md)
 - [Transformer 架构](Transformer_Architecture.md)
+- [生成模型：GAN、VAE 与扩散模型](Generative_Models.md)
 - [优化器](Optimizers.md)
 
-*Last updated: 2026-11-24*
+*Last updated: 2026-12-23*

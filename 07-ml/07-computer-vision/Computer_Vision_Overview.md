@@ -1,7 +1,7 @@
 ---
 title: 计算机视觉概览
 tags: [技术, cv, 图像, 检测]
-updated: "2026-11-10"
+updated: "2026-12-23"
 ---
 
 # 计算机视觉概览
@@ -53,7 +53,7 @@ CV 的目标是让机器从像素中提取语义。四条主线：**分类（这
 | 目标跟踪 | 跨帧保持身份 | 检测 + 匈牙利匹配（SORT/DeepSORT） |
 | 行为识别 | 时序动作分类 | 3D CNN、Two-Stream、Video Transformer |
 | 视频分类 | 整段视频打标签 | 帧采样 + 时序聚合 |
-| 传统 CV | 无需学习的几何处理 | Canny 边缘、Hough 变换、形态学 |
+| 传统 CV（OpenCV） | 无需学习的几何处理 | Canny 边缘、Hough 变换、形态学、模板匹配 |
 
 **传统方法并未过时**：几何标定、模板匹配、阈值分割在**强约束工业场景**里往往比深度模型更稳定、更可解释、更快。**能用地标定解决的问题，不要用神经网络。**
 
@@ -86,4 +86,4 @@ CV 的目标是让机器从像素中提取语义。四条主线：**分类（这
 - Dosovitskiy et al., *An Image is Worth 16x16 Words*（ViT）, 2020
 - Redmon et al., *YOLO* 系列；Carion et al., *DETR*, 2020
 
-*Last updated: 2026-11-10*
+*Last updated: 2026-12-23*

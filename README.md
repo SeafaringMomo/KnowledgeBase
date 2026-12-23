@@ -50,6 +50,7 @@ updated: "2026-12-23"
 | Encoder_Decoder_Architecture | [[07-ml/03-deep-learning/Encoder_Decoder_Architecture]] | The split between understanding (encoder) and generation (decoder), three model shapes, and how attention broke the fixed-vector bottleneck. |
 | Attention_Mechanism | [[07-ml/03-deep-learning/Attention_Mechanism]] | Query-key-value retrieval, scaled dot-product attention, multi-head design, positional encoding and the O(n²) cost wall. |
 | Transformer_Architecture | [[07-ml/03-deep-learning/Transformer_Architecture]] | The 2017 architecture end to end: components, why it replaced RNNs, its three derivative forms and modern improvements. |
+| Generative_Models | [[07-ml/03-deep-learning/Generative_Models]] | GAN, VAE and diffusion models: mechanisms, conditioning, sampling trade-offs and evaluation limits. |
 | LLM_Fundamentals | [[07-ml/04-llm/LLM_Fundamentals]] | Pretraining/SFT/alignment pipeline, scaling laws including Chinchilla, MoE and long-context trends, and the hard limits of LLMs. |
 | AI_Overview | [[07-ml/Overview]] | AI evolution map, capability layers, and three learning routes organised by goal rather than difficulty. |
 | Math_for_ML | [[07-ml/05-foundations/Math_for_ML]] | The math that actually matters: linear algebra as data shape, probability as the origin of loss functions, bias-variance diagnosis. |

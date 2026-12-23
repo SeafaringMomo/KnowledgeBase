@@ -1,7 +1,7 @@
 ---
 title: 自然语言处理概览
 tags: [技术, nlp, 文本, transformer]
-updated: "2026-11-10"
+updated: "2026-12-23"
 ---
 
 # 自然语言处理概览
@@ -14,7 +14,7 @@ NLP 解决"让机器理解与生成人类语言"的问题。它的技术史可�
 | 工序 | 做什么 | 现代做法 | 坑 |
 |---|---|---|---|
 | **分词 Tokenization** | 文本 → token 序列 | BPE / WordPiece / SentencePiece（子词） | 中文分词粒度、多语言混排、特殊字符 |
-| **词表示 Embedding** | token → 稠密向量 | 可学习 embedding 或预训练向量 | 静态词向量无法区分多义词 |
+| **词表示（Word Embedding）** | token → 稠密向量 | 可学习 embedding 或预训练向量 | 静态词向量无法区分多义词 |
 | **上下文编码** | 融合上下文信息 | Transformer（自注意力） | 长文本的 O(n²) 成本 |
 | **任务头** | 输出标签/文本 | 分类头、序列标注头、生成头 | 任务与预训练目标不匹配 |
 
@@ -71,4 +71,4 @@ NLP 解决"让机器理解与生成人类语言"的问题。它的技术史可�
 ## 参考资料
 - 本仓库：[Transformer 架构](../03-deep-learning/Transformer_Architecture.md) · [LLM 基础](../04-llm/LLM_Fundamentals.md) · [RAG](../../12-ai-agent/02-rag/RAG_Pipeline_Basics.md)
 
-*Last updated: 2026-11-10*
+*Last updated: 2026-12-23*
