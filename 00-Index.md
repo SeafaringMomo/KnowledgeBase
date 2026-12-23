@@ -1,7 +1,7 @@
 ---
 title: Obsidian Wiki 总索引
 tags: [index, wiki]
-updated: "2026-12-22"
+updated: "2026-12-23"
 ---
 
 # Obsidian Wiki Index
@@ -83,6 +83,7 @@ updated: "2026-12-22"
 - [SQL Injection & JWT](08-security/01-sql-injection/00-Index.md)
 - [Security & Compliance](08-security/02-compliance/00-Index.md)
 - [Software Protection & Licensing](08-security/03-software-protection/00-Index.md)
+- [Network Security](08-security/04-network-security/00-Index.md)
 
 ### Storage
 - [Cold/Hot Data Storage](09-storage/Cold_Hot_Data_Storage.md)
@@ -102,4 +103,4 @@ updated: "2026-12-22"
 
 ---
 
-*Last updated: 2026-12-22*
+*Last updated: 2026-12-23*

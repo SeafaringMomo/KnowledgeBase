@@ -1,7 +1,7 @@
 ---
 title: 技术笔记
 tags: [index, wiki]
-updated: "2026-12-22"
+updated: "2026-12-23"
 ---
 
 # 技术笔记
@@ -28,6 +28,7 @@ updated: "2026-12-22"
 | Software_Licensing_Architecture | [[08-security/03-software-protection/Software_Licensing_Architecture]] | Four-layer binding architecture for software licensing: packing, hardware dongle, signed license, and virtualization authorization, with runtime verification loop. |
 | Dongle_Challenge_Response | [[08-security/03-software-protection/Dongle_Challenge_Response]] | Hardware dongle internals, non-exportable SM2 private keys, challenge-response protocol, anti-replay design, and vendor comparison. |
 | Code_and_Model_Protection | [[08-security/03-software-protection/Code_and_Model_Protection]] | Python code obfuscation and compilation options, model weight encryption at rest, key hierarchy, and limits of local protection. |
+| DNS_Poisoning | [[08-security/04-network-security/DNS_Poisoning]] | How DNS cache poisoning and on-path forged responses work, how to identify them with dig/DoH, and which defenses actually help. |
 | Hardware_Server | [[06-hardware/01-server/Hardware_Server]] | Summary of hardware server components and tools such as ARM, DDR4 64GB, MobaXterm, and Hyper‑V virtualization. |
 | Databases_and_BigData | [[04-databases/Databases_and_BigData]] | Analysis of databases and big‑data technologies like JDBC, analytical databases, OpenGauss, TDengine, Spark, Doris, and IoTDB. |
 | Containers_and_Orchestration | [[05-devops/01-containers/Containers_and_Orchestration]] | Overview of container technologies and orchestration tools including Docker, K3s, Kubernetes, Kafka, and HTTP/Stream data flows. |
